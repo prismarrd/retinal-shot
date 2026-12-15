@@ -1,0 +1,1848 @@
+/* ==========================================================================
+   CELIMAX RETINAL SHOT — IDENTIDAD VISUAL Y ESTILOS
+   Estética: Skincare Coreano Premium (Blanco Cálido, Plateado Metálico, Verde Lima, Negro)
+   ========================================================================== */
+
+:root {
+    --bg-warm: #FAFBF8;
+    --bg-white: #FFFFFF;
+    --bg-soft: #F3F5F7;
+    --silver-light: #E8ECEF;
+    --silver-metallic: #C4CCD4;
+    --silver-dark: #8D96A0;
+
+    --lime: #9CE01B;
+    --lime-hover: #8AD00D;
+    --lime-soft: #F2FCE2;
+    --lime-border: #C4EB73;
+
+    --ink: #121417;
+    --ink-soft: #555D66;
+    --ink-muted: #7C848D;
+
+    --whatsapp: #25D366;
+    --whatsapp-hover: #1DAA54;
+    --danger: #D93025;
+    --danger-soft: #FEF2F2;
+    --success: #15803D;
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-pill: 999px;
+
+    --shadow-sm: 0 2px 10px rgba(18, 20, 23, 0.05);
+    --shadow-md: 0 10px 28px rgba(18, 20, 23, 0.08);
+    --shadow-lg: 0 18px 40px rgba(18, 20, 23, 0.12);
+
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    --container-max: 500px;
+    --mobile-gutter: 18px;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-warm);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+body.checkout-page {
+    background: linear-gradient(180deg, var(--bg-warm) 0%, var(--bg-soft) 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.checkout-page main {
+    flex: 1;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--ink);
+    letter-spacing: -0.02em;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ==========================================================================
+   1. Barra Superior Fija
+   ========================================================================== */
+.top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 120;
+    background: linear-gradient(90deg, #121417 0%, #1E2328 50%, #121417 100%);
+    color: var(--bg-white);
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border-bottom: 2px solid var(--lime);
+}
+
+/* ==========================================================================
+   Contenedor y Tipografía de Secciones
+   ========================================================================== */
+.page-shell {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 var(--mobile-gutter);
+}
+
+.section-block {
+    padding: 26px 0;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto 18px;
+}
+
+.section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    background-color: var(--lime-soft);
+    border: 1px solid var(--lime-border);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    margin-bottom: 8px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   Botones CTA
+   ========================================================================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px 26px;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--ink);
+    color: var(--bg-white);
+    box-shadow: 0 10px 24px rgba(18, 20, 23, 0.22);
+    border: 1.5px solid var(--lime);
+}
+
+.btn-primary:hover {
+    background-color: #1F242A;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(18, 20, 23, 0.28);
+}
+
+.btn-lime {
+    background-color: var(--lime);
+    color: var(--ink);
+    box-shadow: 0 8px 22px rgba(156, 224, 27, 0.35);
+}
+
+.btn-lime:hover {
+    background-color: var(--lime-hover);
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+    background-color: var(--whatsapp);
+    color: var(--bg-white);
+    box-shadow: 0 10px 24px rgba(37, 211, 102, 0.32);
+}
+
+.btn-whatsapp:hover {
+    background-color: var(--whatsapp-hover);
+    transform: translateY(-1px);
+}
+
+.btn-whatsapp:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.cta-checkout-btn {
+    animation: ctaPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes ctaPulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 8px 22px rgba(156, 224, 27, 0.32), 0 4px 12px rgba(18, 20, 23, 0.25);
+    }
+    50% {
+        transform: scale(1.03);
+        box-shadow: 0 12px 32px rgba(156, 224, 27, 0.65), 0 6px 16px rgba(18, 20, 23, 0.35);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 8px 22px rgba(156, 224, 27, 0.32), 0 4px 12px rgba(18, 20, 23, 0.25);
+    }
+}
+
+.cta-wrap {
+    max-width: 440px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* ==========================================================================
+   Espacios de Imágenes Configurables (Conserva proporciones del packaging)
+   ========================================================================== */
+.media-frame {
+    position: relative;
+    width: 100%;
+    background: linear-gradient(145deg, #FFFFFF 0%, #EFF2F5 55%, #E3E8ED 100%);
+    border: 1px solid var(--silver-metallic);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+}
+
+.media-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Nunca recorta, deforma ni estira el tubo original */
+    object-position: center;
+    padding: 12px;
+}
+
+.media-frame--cover img {
+    object-fit: cover;
+    padding: 0;
+}
+
+.media-placeholder {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+    gap: 10px;
+    color: var(--ink-soft);
+    width: 100%;
+    height: 100%;
+}
+
+.media-frame.is-placeholder img {
+    display: none;
+}
+
+.media-frame.is-placeholder .media-placeholder {
+    display: flex;
+}
+
+.placeholder-pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-metallic);
+    color: var(--ink);
+}
+
+.placeholder-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.placeholder-path {
+    font-size: 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.85);
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px dashed var(--silver-dark);
+}
+
+/* ==========================================================================
+   2. Hero Principal
+   ========================================================================== */
+.hero-section {
+    padding: 24px 0 36px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.hero-media-col {
+    position: relative;
+}
+
+.hero-image-frame {
+    aspect-ratio: 4 / 5;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.hero-pack-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    background: rgba(18, 20, 23, 0.88);
+    color: var(--bg-white);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--lime);
+}
+
+.hero-content-col {
+    text-align: center;
+}
+
+.hero-brand-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: linear-gradient(90deg, var(--silver-light), #FFFFFF);
+    border: 1px solid var(--silver-metallic);
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+    margin-bottom: 14px;
+}
+
+.hero-brand-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--lime);
+}
+
+.reviews-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.stars {
+    color: #F59E0B;
+    letter-spacing: 1px;
+}
+
+.hero-product-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+}
+
+.hero-title {
+    font-size: clamp(26px, 5vw, 40px);
+    font-weight: 800;
+    line-height: 1.14;
+    margin-bottom: 14px;
+}
+
+.hero-subtitle {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.hero-key-benefit {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--lime-soft);
+    border: 1px solid var(--lime-border);
+    color: var(--ink);
+    padding: 9px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 13.5px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-pricing-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.hero-savings-badge {
+    display: inline-block;
+    background-color: var(--lime);
+    color: var(--ink);
+    padding: 5px 14px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.price-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.current-price {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.1;
+}
+
+.current-price--pending {
+    font-size: 20px;
+    color: var(--ink-soft);
+    font-weight: 700;
+}
+
+.old-price {
+    font-size: 17px;
+    color: var(--ink-muted);
+    text-decoration: line-through;
+    font-weight: 500;
+}
+
+.hero-special-offer {
+    margin-top: 16px;
+    background: linear-gradient(135deg, #FFFFFF 0%, var(--bg-soft) 100%);
+    border: 1px solid var(--silver-metallic);
+    border-left: 4px solid var(--lime);
+    border-radius: var(--radius-sm);
+    padding: 13px 16px;
+    text-align: left;
+}
+
+.hero-special-offer__title {
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+
+.hero-special-offer__text {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+}
+
+/* ==========================================================================
+   3. Beneficios + 4. Segundo CTA
+   ========================================================================== */
+.benefits-visual-wrap {
+    max-width: 720px;
+    margin: 0 auto 24px;
+}
+
+.benefits-visual-frame {
+    aspect-ratio: 16 / 10;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.benefit-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-md);
+    padding: 14px 12px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.benefit-card:hover {
+    border-color: var(--lime);
+    transform: translateY(-2px);
+}
+
+.benefit-icon-box {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--lime-soft), #FFFFFF);
+    border: 1px solid var(--lime-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink);
+}
+
+.benefit-icon-box svg {
+    width: 22px;
+    height: 22px;
+}
+
+.benefit-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.benefit-text {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.45;
+}
+
+/* ==========================================================================
+   5. Antes y Después
+   ========================================================================== */
+.comparison-section {
+    background-color: var(--bg-white);
+    border-top: 1px solid var(--silver-light);
+    border-bottom: 1px solid var(--silver-light);
+    padding: 20px 0;
+}
+
+.comparison-card {
+    background-color: var(--bg-warm);
+    border: 1px solid var(--silver-metallic);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.comparison-image-frame {
+    aspect-ratio: auto;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+.comparison-image-frame img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    padding: 0;
+    display: block;
+}
+
+.comparison-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.comparison-col {
+    padding: 16px 12px;
+}
+
+.comparison-col--before {
+    background-color: var(--bg-soft);
+    border-right: 1px solid var(--silver-light);
+}
+
+.comparison-col--after {
+    background-color: var(--bg-white);
+}
+
+.comparison-col__title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 14px;
+}
+
+.comparison-col--before .comparison-col__title {
+    color: var(--ink-soft);
+}
+
+.comparison-col--after .comparison-col__title {
+    color: var(--ink);
+    background-color: var(--lime-soft);
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--lime-border);
+}
+
+.comparison-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comparison-list li {
+    position: relative;
+    padding-left: 24px;
+    font-size: 14px;
+    color: var(--ink-soft);
+}
+
+.comparison-col--before .comparison-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--silver-dark);
+    font-weight: 700;
+}
+
+.comparison-col--after .comparison-list li {
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.comparison-col--after .comparison-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--success);
+    font-weight: 800;
+}
+
+.comparison-disclaimer {
+    padding: 14px 20px;
+    background-color: var(--bg-soft);
+    border-top: 1px solid var(--silver-light);
+    font-size: 12px;
+    color: var(--ink-muted);
+    text-align: center;
+}
+
+/* ==========================================================================
+   6. Ingredientes Principales
+   ========================================================================== */
+.ingredients-visual-wrap {
+    max-width: 720px;
+    margin: 0 auto 24px;
+}
+
+.ingredients-visual-frame {
+    aspect-ratio: 16 / 10;
+}
+
+.ingredients-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.ingredient-card {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F7F9FA 100%);
+    border: 1px solid var(--silver-metallic);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.ingredient-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: var(--lime);
+}
+
+.ingredient-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.ingredient-concentration {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--ink);
+    background-color: var(--lime);
+    padding: 3px 12px;
+    border-radius: var(--radius-pill);
+    line-height: 1.2;
+}
+
+.ingredient-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    background-color: var(--silver-light);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+}
+
+.ingredient-name {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.ingredient-desc {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+}
+
+/* ==========================================================================
+   7. Cómo Utilizar
+   ========================================================================== */
+.howto-section {
+    background-color: var(--bg-white);
+    border-top: 1px solid var(--silver-light);
+    border-bottom: 1px solid var(--silver-light);
+    padding: 28px 0;
+}
+
+.howto-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.howto-visual-frame {
+    aspect-ratio: 16 / 10;
+}
+
+.steps-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.step-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background-color: var(--bg-warm);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-md);
+    padding: 16px;
+}
+
+.step-number {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: var(--ink);
+    color: var(--lime);
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.step-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.step-text {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+}
+
+.manufacturer-warning {
+    margin-top: 20px;
+    background-color: var(--lime-soft);
+    border: 1px solid var(--lime-border);
+    border-left: 4px solid var(--ink);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.55;
+}
+
+.manufacturer-warning strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   8. Imagen Grande del Producto
+   ========================================================================== */
+.showcase-card {
+    background: linear-gradient(180deg, #FFFFFF 0%, #EEF2F5 100%);
+    border: 1px solid var(--silver-metallic);
+    border-radius: var(--radius-lg);
+    padding: 24px 18px 28px;
+    text-align: center;
+    box-shadow: var(--shadow-md);
+}
+
+.showcase-frame {
+    aspect-ratio: 3 / 4;
+    max-width: 460px;
+    margin: 0 auto 22px;
+}
+
+.showcase-title {
+    font-size: clamp(22px, 3.5vw, 30px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.showcase-desc {
+    max-width: 580px;
+    margin: 0 auto;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+}
+
+/* ==========================================================================
+   9. Qué Incluye la Compra
+   ========================================================================== */
+.includes-section {
+    background: linear-gradient(145deg, #121417 0%, #1E2228 100%);
+    color: var(--bg-white);
+    padding: 28px 0;
+}
+
+.includes-section .section-eyebrow {
+    background-color: rgba(156, 224, 27, 0.16);
+    color: var(--lime);
+    border-color: rgba(156, 224, 27, 0.45);
+}
+
+.includes-section .section-title {
+    color: var(--bg-white);
+}
+
+.includes-list {
+    max-width: 660px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.includes-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(196, 204, 212, 0.2);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #F3F5F7;
+}
+
+.includes-check {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--lime);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-weight: 900;
+    font-size: 13px;
+}
+
+/* ==========================================================================
+   10. Banner de Urgencia / Disponibilidad
+   ========================================================================== */
+.urgency-wrap {
+    padding-top: 28px;
+}
+
+.urgency-banner {
+    background: linear-gradient(90deg, var(--lime) 0%, #B4F02E 100%);
+    color: var(--ink);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--lime-hover);
+}
+
+/* ==========================================================================
+   11. Testimonios (6 espacios configurables) + 12. CTA
+   ========================================================================== */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.testimonial-card--placeholder {
+    background-color: var(--bg-soft);
+    border: 1.5px dashed var(--silver-metallic);
+    box-shadow: none;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testimonial-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--silver-light), var(--silver-metallic));
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 1px solid var(--silver-metallic);
+}
+
+.testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-name {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.verified-buyer {
+    font-size: 12px;
+    color: var(--success);
+    font-weight: 600;
+}
+
+.placeholder-tag {
+    font-size: 11px;
+    color: var(--ink-muted);
+    font-weight: 600;
+}
+
+.testimonial-stars {
+    color: #F59E0B;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.testimonial-text {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+}
+
+.testimonial-result-img {
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--silver-light);
+    background-color: var(--bg-soft);
+}
+
+.testimonial-result-img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.testimonial-result-placeholder {
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    background-color: var(--bg-soft);
+    border: 1px dashed var(--silver-metallic);
+    border-radius: var(--radius-sm);
+}
+
+.testimonial-result-placeholder code {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    background: var(--bg-white);
+    padding: 3px 8px;
+    border-radius: 5px;
+    border: 1px solid var(--silver-light);
+}
+
+/* ==========================================================================
+   13. Badges de Confianza & 14. Información de Entrega
+   ========================================================================== */
+.trust-section {
+    padding: 12px 0 36px;
+}
+
+.trust-badges {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.trust-badge-item {
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-md);
+    padding: 16px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink);
+    box-shadow: var(--shadow-sm);
+}
+
+.trust-badge-item svg {
+    width: 24px;
+    height: 24px;
+    color: var(--ink);
+}
+
+.delivery-info {
+    background: linear-gradient(135deg, #FFFFFF 0%, var(--bg-soft) 100%);
+    border: 1px solid var(--silver-metallic);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    text-align: center;
+}
+
+.delivery-info__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.delivery-pill {
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.delivery-note {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   15. Preguntas Frecuentes (FAQ)
+   ========================================================================== */
+.faq-section {
+    padding: 16px 0 48px;
+}
+
+.faq-list {
+    max-width: 740px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.faq-list details {
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.faq-list summary {
+    padding: 16px 44px 16px 18px;
+    font-weight: 700;
+    font-size: 14.5px;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    color: var(--ink);
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary::after {
+    content: "+";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--lime-soft);
+    border: 1px solid var(--lime-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.faq-list details[open] summary::after {
+    content: "−";
+    background-color: var(--lime);
+}
+
+.faq-list details p {
+    padding: 0 18px 16px;
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   16. Footer
+   ========================================================================== */
+.footer {
+    background-color: var(--ink);
+    color: var(--silver-light);
+    text-align: center;
+    padding: 14px 18px;
+    border-top: 2px solid var(--lime);
+}
+
+.footer-brand {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    color: var(--bg-white);
+    margin-bottom: 2px;
+}
+
+.footer-meta {
+    font-size: 11.5px;
+    color: var(--silver-dark);
+}
+
+/* ==========================================================================
+   17. Botón Flotante de Ordenar & 18. Botón Flotante de WhatsApp
+   ========================================================================== */
+.order-float-btn {
+    position: fixed;
+    bottom: 18px;
+    left: 16px;
+    z-index: 110;
+    background-color: var(--ink);
+    color: var(--bg-white);
+    border: 1.5px solid var(--lime);
+    padding: 13px 22px;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    box-shadow: var(--shadow-lg);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.order-float-btn:hover {
+    background-color: #1F242A;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 18px;
+    right: 16px;
+    z-index: 110;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: var(--whatsapp);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.38);
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.06);
+}
+
+.whatsapp-float svg {
+    width: 28px;
+    height: 28px;
+    fill: var(--bg-white);
+}
+
+/* ==========================================================================
+   CHECKOUT INDEPENDIENTE (checkout.html)
+   ========================================================================== */
+.checkout-shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px var(--mobile-gutter) 44px;
+}
+
+.checkout-back-row {
+    margin-bottom: 16px;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+}
+
+.back-link:hover {
+    color: var(--ink);
+    border-color: var(--silver-metallic);
+}
+
+.checkout-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.checkout-header h1 {
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.checkout-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--silver-light);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+}
+
+.checkout-product-mini {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.checkout-thumb {
+    width: 78px;
+    height: 78px;
+    flex-shrink: 0;
+    border-radius: var(--radius-sm);
+    aspect-ratio: 1 / 1;
+}
+
+.checkout-thumb img {
+    padding: 6px;
+}
+
+.checkout-product-info h2 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.checkout-stock-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--success);
+    background-color: #ECFDF3;
+    padding: 3px 10px;
+    border-radius: var(--radius-pill);
+    margin-top: 4px;
+}
+
+.checkout-step-title {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+/* Tarjetas Selector de Ofertas */
+.offers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.offer-card {
+    position: relative;
+    border: 1.5px solid var(--silver-light);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    cursor: pointer;
+    background-color: var(--bg-white);
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offer-card.active {
+    border: 2px solid var(--ink);
+    background-color: var(--lime-soft);
+    box-shadow: var(--shadow-sm);
+}
+
+.offer-badge {
+    position: absolute;
+    top: -11px;
+    right: 14px;
+    background-color: var(--lime);
+    color: var(--ink);
+    border: 1px solid var(--ink);
+    padding: 3px 11px;
+    border-radius: var(--radius-pill);
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.offer-radio {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.offer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.offer-title-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.radio-custom {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    border: 2px solid var(--silver-dark);
+    border-radius: 50%;
+    position: relative;
+    flex-shrink: 0;
+    background-color: var(--bg-white);
+}
+
+.offer-card.active .radio-custom {
+    border-color: var(--ink);
+}
+
+.offer-card.active .radio-custom::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background-color: var(--ink);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.offer-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 15.5px;
+    color: var(--ink);
+}
+
+.offer-sub {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+}
+
+.offer-price-block {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.offer-current-price {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 17px;
+    color: var(--ink);
+}
+
+.offer-old-price {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    text-decoration: line-through;
+}
+
+.offer-benefits {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--silver-metallic);
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.offer-benefits li {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.offer-benefits li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 800;
+}
+
+/* Formulario Checkout */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1.5px solid var(--silver-metallic);
+    border-radius: var(--radius-sm);
+    font-size: 15px;
+    font-family: var(--font-body);
+    color: var(--ink);
+    background-color: var(--bg-warm);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--ink);
+    background-color: var(--bg-white);
+}
+
+.form-control.is-invalid {
+    border-color: var(--danger);
+    background-color: var(--danger-soft);
+}
+
+select.form-control {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23121417' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 40px;
+}
+
+.field-error {
+    display: none;
+    margin-top: 5px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--danger);
+}
+
+.field-error.visible {
+    display: block;
+}
+
+.form-alert {
+    display: none;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background-color: var(--danger-soft);
+    border: 1px solid #FECACA;
+    color: var(--danger);
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.form-alert.visible {
+    display: block;
+}
+
+/* Resumen del Pedido (estilo compacto Calcium adaptado a Retinal Shot) */
+.order-summary {
+    background-color: var(--lime-soft);
+    border: 1px dashed var(--lime-hover);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    margin: 20px 0;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin-bottom: 11px;
+}
+
+.summary-product {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.summary-shipping {
+    color: #4D7C0F;
+    font-weight: 600;
+}
+
+.summary-row--savings {
+    color: var(--danger);
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.summary-divider {
+    height: 1px;
+    background-color: var(--lime-border);
+    margin: 14px 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--ink);
+}
+
+.summary-total span:last-child {
+    font-size: 20px;
+}
+
+.security-badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.security-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-soft);
+}
+
+.security-badge svg {
+    width: 15px;
+    height: 15px;
+    fill: var(--ink-soft);
+}
+
+/* ==========================================================================
+   Responsive Tablets, Laptops y Desktop
+   ========================================================================== */
+@media (min-width: 640px) {
+    .delivery-info__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 880px) {
+    .checkout-layout {
+        grid-template-columns: 1fr 1.05fr;
+        gap: 24px;
+    }
+}
+
+/* ==========================================================================
+   Modal de Checkout en la misma página (Ventana emergente estilo Calcium)
+   ========================================================================== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(18, 20, 23, 0.68);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-content {
+    background-color: var(--bg-white);
+    width: 100%;
+    max-width: 540px;
+    border-radius: 24px 24px 0 0;
+    padding: 26px 20px 28px;
+    position: relative;
+    max-height: 92vh;
+    overflow-y: auto;
+    box-shadow: 0 -10px 40px rgba(18, 20, 23, 0.25);
+    animation: slideUpModal 0.28s ease-out;
+}
+
+@keyframes slideUpModal {
+    from {
+        opacity: 0;
+        transform: translateY(36px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--silver-metallic);
+    background-color: var(--bg-soft);
+    color: var(--ink);
+    font-size: 22px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.modal-close:hover {
+    background-color: var(--silver-light);
+}
+
+.modal-header {
+    text-align: center;
+    margin-bottom: 14px;
+    padding: 0 34px 0;
+}
+
+.modal-title {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.modal-subtitle {
+    font-size: 13px;
+    color: var(--ink-soft);
+}
+
+.modal-offers-compact {
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.modal-offers-compact .offer-card {
+    padding: 12px 14px;
+}
+
+.modal-offers-compact .offer-benefits {
+    margin-top: 8px;
+    padding-top: 8px;
+    gap: 2px;
+}
+
+.modal-offers-compact .offer-benefits li {
+    font-size: 12px;
+}
+
+.modal-form-box {
+    background-color: var(--bg-warm);
+    border: 1.5px solid var(--silver-metallic);
+    border-top: 3px solid var(--lime);
+    border-radius: var(--radius-md);
+    padding: 16px 14px;
+}
+
+@media (min-width: 640px) {
+    .modal-overlay {
+        align-items: center;
+        padding: 20px;
+    }
+
+    .modal-content {
+        border-radius: var(--radius-lg);
+        padding: 28px 24px;
+        max-height: 90vh;
+    }
+}

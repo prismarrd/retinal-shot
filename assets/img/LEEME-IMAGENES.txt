@@ -1,0 +1,17 @@
+ESTRUCTURA GENÉRICA DE IMÁGENES (SIRVE PARA CUALQUIER PRODUCTO)
+Acepta automáticamente formatos: .png, .jpg, .jpeg, .webp o .avif
+
+1. Imágenes del producto (en esta carpeta assets/img/):
+   - producto1.png  -> Imagen principal del Hero (y resumen de checkout.html)
+   - producto2.png  -> Imagen comparativa de Antes y Después
+   - producto3.png  -> Imagen grande del producto (antes de "¿Qué incluye tu compra?")
+   - Opcionales (si activas mostrar: true en config.js): producto4, producto5, producto6
+
+2. Imágenes de comentarios en Testimonios (en assets/img/testimonios/):
+   - t1.jpg  -> Comentario de Teresa L.
+   - t2.jpg  -> Comentario de Margarita R.
+   - t3.jpg  -> Comentario de Elena P.
+   - Opcionales (si activas más testimonios en config.js): t4, t5, t6
+
+3. Fotos de perfil (ya copiadas en assets/img/perfil-testimonios/):
+   - perfil1.jpg a perfil8.jpg
