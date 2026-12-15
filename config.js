@@ -386,7 +386,7 @@ const CONFIG = {
         }
     ],
 
-    // 17. SEO y Datos Estructurados
+    // 17. SEO y Datos Estructurado
     seo: {
         title: "Retinal Shot | Skincare Coreano Antiedad con Retinal 0.1% en RD",
         checkoutTitle: "Finalizar Pedido | Retinal Shot",
