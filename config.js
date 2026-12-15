@@ -41,7 +41,7 @@ const CONFIG = {
         whatsappTelefono: "18097651290", // https://wa.me/18097651290
         whatsappMensajeDirecto: "Hola. Quiero recibir más información sobre Retinal Shot...",
         // Meta Pixel ID (mismo de Calcium Antiedad)
-        pixelId: "2293470854807086"
+        pixelId: "1806304374058727"
     },
 
     // 4. Precios y Ofertas Configurables (NO inventar precios: asignar montos reales en DOP cuando corresponda)
